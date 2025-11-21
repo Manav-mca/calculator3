@@ -19,7 +19,7 @@ def main():
     while True:
         num1 = float(input("Enter first number: "))
         num2 = float(input("Enter second number: "))
-        operator = input("Enter operator (+, -, *, /): ")
+        operator = ("Enter operator (+, -, *, /): ")
         
         calc = Calculator(num1, num2)
         
@@ -29,7 +29,7 @@ def main():
             result = calc.sub()
         elif operator == "*":
             result = calc.mul()
-        elif operator == "/":
+        elif operator == "/":c
             result = calc.div()
         else:
             result = "Invalid operator"
